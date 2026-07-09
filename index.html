@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frontline 2D: Road to Cologne</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+    <div id="game-container">
+        <header>
+            <div id="hud">
+                <span>📍 <strong id="location-display">Im Landungsboot</strong></span>
+                <span>❤️ HP: <strong id="hp-display">100</strong></span>
+            </div>
+        </header>
+        
+        <canvas id="gameCanvas" width="800" height="400"></canvas>
+        
+        <div id="instructions">Steuerung: <strong>W, A, S, D</strong> oder <strong>Pfeiltasten</strong>. Laufe nach rechts durch die Rampe, um den Strand zu stürmen!</div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
